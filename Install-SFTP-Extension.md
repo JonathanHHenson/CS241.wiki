@@ -12,10 +12,32 @@
 ![](https://raw.githubusercontent.com/JonathanHHenson/CS241/main/InstallSFTP/SearchConfig.png)
 1. Edit the config to look like mine. Change the host, port, username, password and remotePath. The port must be 215. You may use any host in the range 157.201.194.201-210
 ![](https://raw.githubusercontent.com/JonathanHHenson/CS241/main/InstallSFTP/EditConfig.png)
-1. A new symbol that looks like paper with a cloud in the corner should appear in the sidebar. Click on that and expand "BYU Linux Cloud". When you do that a password prompt will appear. Enter your password.
+1. Save the config file
+1. Go to the SFTP Explorer. Then click on "BYU Linux Cloud" to expand it. 
+![](https://raw.githubusercontent.com/JonathanHHenson/CS241/main/InstallSFTP/StartConnection.png)
+1. Enter your password into the password prompt
 ![](https://raw.githubusercontent.com/JonathanHHenson/CS241/main/InstallSFTP/LoginSFTP.png)
-![](https://raw.githubusercontent.com/JonathanHHenson/CS241/main/InstallSFTP/EditLocal.png)
-![](https://raw.githubusercontent.com/JonathanHHenson/CS241/main/InstallSFTP/AccessLocal.png)
-![](https://raw.githubusercontent.com/JonathanHHenson/CS241/main/InstallSFTP/DeleteFile.png)
+
+## Open SSH Terminal
+
+1. 
 ![](https://raw.githubusercontent.com/JonathanHHenson/CS241/main/InstallSFTP/OpenSSH.png)
 ![](https://raw.githubusercontent.com/JonathanHHenson/CS241/main/InstallSFTP/LoginSSH.png)
+
+## Edit Files
+
+1. Before you can edit files, you need to download it locally. Do this by right-clicking on the file and selecting "Edit in Local"
+![](https://raw.githubusercontent.com/JonathanHHenson/CS241/main/InstallSFTP/EditLocal.png)
+1. Now go to the project explorer and you can view and edit the files you have downloaded there.
+![](https://raw.githubusercontent.com/JonathanHHenson/CS241/main/InstallSFTP/AccessLocal.png)
+1. Any files you edit will automatically be synced to the Linux Server
+
+## Create Files
+
+Any files you create in the project explorer will automatically be uploaded and synced to the Linux Server.
+
+## Deleting Files
+
+1. Delete the file from the project explorer
+1. Navigate to the SFTP Explorer. Right click on the file you want to delete, then select "Delete"
+![](https://raw.githubusercontent.com/JonathanHHenson/CS241/main/InstallSFTP/DeleteFile.png)
