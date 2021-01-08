@@ -20,9 +20,11 @@
 
 ## Open SSH Terminal
 
-1. 
+1. Go to the SFTP Explorer. Right click on "BYU Linux Cloud" and select "Open SSH in Terminal"
 ![](https://raw.githubusercontent.com/JonathanHHenson/CS241/main/InstallSFTP/OpenSSH.png)
+1. The Terminal is now open. Type your password in the terminal to login
 ![](https://raw.githubusercontent.com/JonathanHHenson/CS241/main/InstallSFTP/LoginSSH.png)
+1. You can use the Terminal to type in the commands you need to run, such as python3, testBed and submit.
 
 ## Edit Files
 
